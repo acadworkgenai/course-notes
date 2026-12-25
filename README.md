@@ -8,5 +8,6 @@ Each folder holds the `.tex` source (saved often) and the compiled `.pdf` (saved
 
 ## Courses
 - [Homological Algebra](homological-algebra/)
+- [Algebraic de Rham Cohomology](algebraic-de-rham-cohomology/)
 
 Back to the hub: [work-log](https://github.com/acadworkgenai/work-log)
